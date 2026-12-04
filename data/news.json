@@ -1,6 +1,36 @@
 {
-  "lastUpdated": "2026-12-03T16:13:35.573568Z",
+  "lastUpdated": "2026-12-04T21:46:45.433187Z",
   "articles": [
+    {
+      "headline": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "source": "AI News & Artificial Intellige",
+      "date": "Dec 2026",
+      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+    },
+    {
+      "headline": "The biggest obstacle to runaway AI is paying for compute",
+      "source": "AI News & Artificial Intellige",
+      "date": "Dec 2026",
+      "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
+    },
+    {
+      "headline": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "source": "AI News & Artificial Intellige",
+      "date": "Dec 2026",
+      "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
+    },
+    {
+      "headline": "The most important indicator in AI hasn\u2019t turned red yet",
+      "source": "AI News & Artificial Intellige",
+      "date": "Dec 2026",
+      "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
+    },
+    {
+      "headline": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "source": "AI News & Artificial Intellige",
+      "date": "Dec 2026",
+      "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/"
+    },
     {
       "headline": "Dew\u2019s new web browser is an Arc alternative with AI agents",
       "source": "AI News & Artificial Intellige",
@@ -30,36 +60,6 @@
       "source": "AI News & Artificial Intellige",
       "date": "Dec 2026",
       "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
-    },
-    {
-      "headline": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "source": "AI News & Artificial Intellige",
-      "date": "Dec 2026",
-      "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/"
-    },
-    {
-      "headline": "Instagram cracks down on undisclosed realistic AI-generated content",
-      "source": "AI News & Artificial Intellige",
-      "date": "Dec 2026",
-      "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
-    },
-    {
-      "headline": "OpenAI rolls out Dots agent to ChatGPT Plus",
-      "source": "AI News & Artificial Intellige",
-      "date": "Dec 2026",
-      "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
-    },
-    {
-      "headline": "AWS is making Anthropic Claude available on-premises for the first time",
-      "source": "AI News & Artificial Intellige",
-      "date": "Dec 2026",
-      "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
-    },
-    {
-      "headline": "Ambani\u2019s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
-      "source": "AI News & Artificial Intellige",
-      "date": "Dec 2026",
-      "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/"
     }
   ]
 }
