@@ -1,6 +1,42 @@
 {
-  "lastUpdated": "2026-12-10T04:51:14.109150Z",
+  "lastUpdated": "2026-12-11T06:54:37.302347Z",
   "articles": [
+    {
+      "headline": "Google engineer resigns over \u2018reckless pace of AI development\u2019",
+      "source": "AI News & Artificial Intellige",
+      "date": "Dec 2026",
+      "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+    },
+    {
+      "headline": "Gemini in Chrome can now automatically apply saved AI skills",
+      "source": "AI News & Artificial Intellige",
+      "date": "Dec 2026",
+      "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+    },
+    {
+      "headline": "Instinct brings its AI agent to Google Messages with RCS support",
+      "source": "AI News & Artificial Intellige",
+      "date": "Dec 2026",
+      "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
+    },
+    {
+      "headline": "Sunflower\u2019s AI email app is designed to make your inbox a calmer place",
+      "source": "AI News & Artificial Intellige",
+      "date": "Dec 2026",
+      "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/"
+    },
+    {
+      "headline": "Nscale\u2019s Anthropic data center on hold as Nvidia\u2019s austerity bites",
+      "source": "AI News & Artificial Intellige",
+      "date": "Dec 2026",
+      "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+    },
+    {
+      "headline": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "source": "AI News & Artificial Intellige",
+      "date": "Dec 2026",
+      "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
+    },
     {
       "headline": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
       "source": "AI News & Artificial Intellige",
@@ -24,42 +60,6 @@
       "source": "AI News & Artificial Intellige",
       "date": "Dec 2026",
       "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/"
-    },
-    {
-      "headline": "Claude\u2019s new explore page will let you find artifacts created by your colleagues",
-      "source": "AI News & Artificial Intellige",
-      "date": "Dec 2026",
-      "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"
-    },
-    {
-      "headline": "As Google launches its AI agent \u2018minis,\u2019 Meta\u2019s Muse comes to Messenger",
-      "source": "AI News & Artificial Intellige",
-      "date": "Dec 2026",
-      "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
-    },
-    {
-      "headline": "ChatGPT is once again Apple\u2019s most downloaded free iPhone app in the US",
-      "source": "AI News & Artificial Intellige",
-      "date": "Dec 2026",
-      "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
-    },
-    {
-      "headline": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-      "source": "AI News & Artificial Intellige",
-      "date": "Dec 2026",
-      "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
-    },
-    {
-      "headline": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-      "source": "AI News & Artificial Intellige",
-      "date": "Dec 2026",
-      "link": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/"
-    },
-    {
-      "headline": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-      "source": "AI News & Artificial Intellige",
-      "date": "Dec 2026",
-      "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/"
     }
   ]
 }
