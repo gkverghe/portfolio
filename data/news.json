@@ -1,6 +1,18 @@
 {
-  "lastUpdated": "2026-12-17T18:47:51.457898Z",
+  "lastUpdated": "2026-12-18T18:35:07.599132Z",
   "articles": [
+    {
+      "headline": "OpenAI adds live video chat to ChatGPT",
+      "source": "AI News & Artificial Intellige",
+      "date": "Dec 2026",
+      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+    },
+    {
+      "headline": "Thinking Machines launches its real-time AI model in limited preview",
+      "source": "AI News & Artificial Intellige",
+      "date": "Dec 2026",
+      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+    },
     {
       "headline": "Mistral takes aim at China\u2019s open AI dominance with two new models",
       "source": "AI News & Artificial Intellige",
@@ -48,18 +60,6 @@
       "source": "AI News & Artificial Intellige",
       "date": "Dec 2026",
       "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
-    },
-    {
-      "headline": "State AGs say they don\u2019t need new laws to rein in frontier AI",
-      "source": "AI News & Artificial Intellige",
-      "date": "Dec 2026",
-      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
-    },
-    {
-      "headline": "Muse arrives on Meta AI glasses in the US",
-      "source": "AI News & Artificial Intellige",
-      "date": "Dec 2026",
-      "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
     }
   ]
 }
