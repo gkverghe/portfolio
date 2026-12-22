@@ -1,45 +1,45 @@
 {
-  "lastUpdated": "2026-12-21T21:55:21.855093Z",
+  "lastUpdated": "2026-12-22T20:08:50.276640Z",
   "stocks": [
     {
       "ticker": "NVDA",
-      "name": "NVIDIA Corporation",
-      "price": 141.44,
+      "name": "Nvidia Corp",
+      "price": 135.26,
       "marketCap": "3.4T",
-      "change": 0.16,
-      "previousClose": 141.22
+      "change": -4.37,
+      "previousClose": 141.44
     },
     {
       "ticker": "GOOGL",
       "name": "Alphabet Inc.",
-      "price": 290.16,
-      "marketCap": "3.5T",
-      "change": 2.72,
-      "previousClose": 282.49
+      "price": 289.11,
+      "marketCap": "3.6T",
+      "change": -0.36,
+      "previousClose": 290.16
     },
     {
       "ticker": "MSFT",
       "name": "Microsoft Corporation",
-      "price": 458.76,
+      "price": 456.92,
       "marketCap": "3.4T",
-      "change": 1.46,
-      "previousClose": 452.15
+      "change": -0.4,
+      "previousClose": 458.76
     },
     {
       "ticker": "AMZN",
       "name": "Amazon.com Inc",
-      "price": 269.62,
+      "price": 271.86,
       "marketCap": "2.9T",
-      "change": 1.98,
-      "previousClose": 264.38
+      "change": 0.83,
+      "previousClose": 269.62
     },
     {
       "ticker": "META",
       "name": "Meta Platforms, Inc.",
-      "price": 722.49,
+      "price": 732.06,
       "marketCap": "1.8T",
-      "change": 1.41,
-      "previousClose": 712.46
+      "change": 1.32,
+      "previousClose": 722.49
     }
   ]
 }
