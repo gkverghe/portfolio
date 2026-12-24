@@ -1,11 +1,35 @@
 {
-  "lastUpdated": "2026-12-23T19:45:40.790673Z",
+  "lastUpdated": "2026-12-24T19:44:56.987510Z",
   "articles": [
+    {
+      "headline": "Why tech made us feel insane this year",
+      "source": "AI News & Artificial Intellige",
+      "date": "Dec 2026",
+      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
+    },
+    {
+      "headline": "Popular to-do app Things now works with ChatGPT and Claude",
+      "source": "AI News & Artificial Intellige",
+      "date": "Dec 2026",
+      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+    },
+    {
+      "headline": "Sam Altman proposes a new federal agency, says AI safety \u2018requires the attention of the federal government\u2019",
+      "source": "AI News & Artificial Intellige",
+      "date": "Dec 2026",
+      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+    },
     {
       "headline": "Inside Anthropic, AI agents run the show and humans try to catch up",
       "source": "AI News & Artificial Intellige",
       "date": "Dec 2026",
       "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+    },
+    {
+      "headline": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "source": "AI News & Artificial Intellige",
+      "date": "Dec 2026",
+      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
     },
     {
       "headline": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
@@ -36,30 +60,6 @@
       "source": "AI News & Artificial Intellige",
       "date": "Dec 2026",
       "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
-    },
-    {
-      "headline": "Are we in the middle of the next crypto war?",
-      "source": "AI News & Artificial Intellige",
-      "date": "Dec 2026",
-      "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
-    },
-    {
-      "headline": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "source": "AI News & Artificial Intellige",
-      "date": "Dec 2026",
-      "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
-    },
-    {
-      "headline": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis \u2014then cashing in on it",
-      "source": "AI News & Artificial Intellige",
-      "date": "Dec 2026",
-      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
-    },
-    {
-      "headline": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "source": "AI News & Artificial Intellige",
-      "date": "Dec 2026",
-      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
     }
   ]
 }
