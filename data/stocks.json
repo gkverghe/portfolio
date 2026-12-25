@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-24T19:44:56.987501Z",
+  "lastUpdated": "2026-12-25T19:31:24.792759Z",
   "stocks": [
     {
       "ticker": "NVDA",
       "name": "Nvidia Corp",
       "price": 141.86,
-      "marketCap": "3.2T",
+      "marketCap": "3.4T",
       "change": 0.75,
       "previousClose": 140.81
     },
