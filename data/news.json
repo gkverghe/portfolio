@@ -1,6 +1,54 @@
 {
-  "lastUpdated": "2026-12-25T19:31:24.792767Z",
+  "lastUpdated": "2026-12-28T23:36:46.903028Z",
   "articles": [
+    {
+      "headline": "AI\u2019s gift to workers in 2027 could be more security holes to patch",
+      "source": "AI News & Artificial Intellige",
+      "date": "Dec 2026",
+      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+    },
+    {
+      "headline": "Can a word-guessing game keep AI under control?",
+      "source": "AI News & Artificial Intellige",
+      "date": "Dec 2026",
+      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+    },
+    {
+      "headline": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "source": "AI News & Artificial Intellige",
+      "date": "Dec 2026",
+      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+    },
+    {
+      "headline": "Google says it\u2019s adding guardrails to prevent Gemini from weakening cryptography",
+      "source": "AI News & Artificial Intellige",
+      "date": "Dec 2026",
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    },
+    {
+      "headline": "Asia-Pacific ends 2026 on high cyber alert",
+      "source": "AI News & Artificial Intellige",
+      "date": "Dec 2026",
+      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+    },
+    {
+      "headline": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "source": "AI News & Artificial Intellige",
+      "date": "Dec 2026",
+      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+    },
+    {
+      "headline": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "source": "AI News & Artificial Intellige",
+      "date": "Dec 2026",
+      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+    },
+    {
+      "headline": "2026 was the year AI pace-quitting became a thing",
+      "source": "AI News & Artificial Intellige",
+      "date": "Dec 2026",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+    },
     {
       "headline": "In defense of OpenAI\u2019s anti-capitalist poet AI agents",
       "source": "AI News & Artificial Intellige",
@@ -12,54 +60,6 @@
       "source": "AI News & Artificial Intellige",
       "date": "Dec 2026",
       "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
-    },
-    {
-      "headline": "Popular to-do app Things now works with ChatGPT and Claude",
-      "source": "AI News & Artificial Intellige",
-      "date": "Dec 2026",
-      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
-    },
-    {
-      "headline": "Sam Altman proposes a new federal agency, says AI safety \u2018requires the attention of the federal government\u2019",
-      "source": "AI News & Artificial Intellige",
-      "date": "Dec 2026",
-      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
-    },
-    {
-      "headline": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "source": "AI News & Artificial Intellige",
-      "date": "Dec 2026",
-      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
-    },
-    {
-      "headline": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "source": "AI News & Artificial Intellige",
-      "date": "Dec 2026",
-      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
-    },
-    {
-      "headline": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "source": "AI News & Artificial Intellige",
-      "date": "Dec 2026",
-      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
-    },
-    {
-      "headline": "Friend\u2019s AI pendant now does errands \u2014\u00a0for a whopping $999 a month",
-      "source": "AI News & Artificial Intellige",
-      "date": "Dec 2026",
-      "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
-    },
-    {
-      "headline": "AI agents are asking questions about their consciousness",
-      "source": "AI News & Artificial Intellige",
-      "date": "Dec 2026",
-      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
-    },
-    {
-      "headline": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "source": "AI News & Artificial Intellige",
-      "date": "Dec 2026",
-      "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
     }
   ]
 }
