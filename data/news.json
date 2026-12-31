@@ -1,6 +1,18 @@
 {
-  "lastUpdated": "2026-12-30T23:46:37.096354Z",
+  "lastUpdated": "2026-12-31T20:45:36.913532Z",
   "articles": [
+    {
+      "headline": "AI is coming up with math that even experts find strange",
+      "source": "AI News & Artificial Intellige",
+      "date": "Dec 2026",
+      "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+    },
+    {
+      "headline": "The AI graveyard: a running list of projects and startups that didn\u2019t make it",
+      "source": "AI News & Artificial Intellige",
+      "date": "Dec 2026",
+      "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+    },
     {
       "headline": "How to get the AI pop-ups in your Google Docs to go away",
       "source": "AI News & Artificial Intellige",
@@ -48,18 +60,6 @@
       "source": "AI News & Artificial Intellige",
       "date": "Dec 2026",
       "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
-    },
-    {
-      "headline": "Google says it\u2019s adding guardrails to prevent Gemini from weakening cryptography",
-      "source": "AI News & Artificial Intellige",
-      "date": "Dec 2026",
-      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
-    },
-    {
-      "headline": "Asia-Pacific ends 2026 on high cyber alert",
-      "source": "AI News & Artificial Intellige",
-      "date": "Dec 2026",
-      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
     }
   ]
 }
